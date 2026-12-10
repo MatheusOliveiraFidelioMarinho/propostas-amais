@@ -40,6 +40,12 @@ Propostas cadastradas:
   slide (nome, cargo, telefone e e-mail) é editável no painel, aba Dados; não
   tem materiais nem serviços. Gerada a partir do deck no formato Slides por
   `alphaville /portal/converter.py`, sem as notas do apresentador.
+- **Alphaville Residencial 2 · Relatório técnico e levantamento**: apresentação
+  ao Conselho Diretor com histórico, inventário dos equipamentos (comodato e
+  patrimônio da Associação), pontos de atenção, recomendações técnicas e o
+  Condfy (`propostas/alphaville-relatorio/proposta.html`). Gerada por
+  `alphaville /portal/relatorio/build.py`; só o responsável do último slide é
+  editável no painel, aba Dados.
 - **UFV Samambaia · CFTV térmico de perímetro**: apresentação hospedada como
   está, sem campos editáveis.
 
